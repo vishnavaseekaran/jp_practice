@@ -1,0 +1,9 @@
+customer_id,segment,sales,converted
+1,A,100,1
+2,A,150,0
+3,B,200,1
+4,B,50,0
+5,A,300,1
+6,C,120,0
+7,C,180,1
+8,B,90,0
